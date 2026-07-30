@@ -1,16 +1,92 @@
-# React + Vite
+# Notes App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple Notes application built with React. This project demonstrates the basics of React, including state management with `useState`, DOM manipulation with `useRef`, and rendering dynamic lists.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Add new notes
+* Display notes in a list
+* Ignore empty notes
+* Clear the input field after adding a note
+* Automatically focus the input field after adding a note using `useRef`
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React
+* JavaScript (ES6+)
+* JSX
+* CSS
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+Make sure you have the following installed:
+
+* Node.js
+* npm
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone <repository-url>
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd notes-app
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open your browser and visit the local development URL displayed in your terminal (typically `http://localhost:5173` when using Vite).
+
+## Project Structure
+
+```text
+src/
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## What I Learned
+
+This project helped me practice:
+
+* Managing state with `useState`
+* Using `useRef` to access and focus an input element
+* Handling user input with controlled components
+* Rendering lists using the `map()` method
+* Preventing empty form submissions
+* Updating the UI based on state changes
+
+## Future Improvements
+
+* Delete notes
+* Edit existing notes
+* Save notes using Local Storage
+* Add timestamps
+* Add categories or tags
+* Improve the user interface
+
+## License
+
+This project is open source and available under the MIT License.
+
+## Author
+
+**Ndonwi Ashley Cheo**
